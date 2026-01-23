@@ -1,0 +1,53 @@
+{
+    "$schema": "https://turbo.build/schema.json",
+    "tasks": {
+      "lint": {
+        "outputs": [],
+        "cache": true
+      },
+      "format": {
+        "outputs": [],
+        "cache": true
+      },
+      "typecheck": {
+        "outputs": [],
+        "cache": true
+      },
+      "test": {
+        "dependsOn": ["^build"],
+        "outputs": ["coverage/**", "junit.xml"],
+        "cache": true
+      },
+      "dev": {
+        "cache": false,
+        "persistent": true
+      },
+      "build": {
+        "dependsOn": ["^build"],
+        "outputs": [".next/**", "dist/**", "build/**"],
+        "cache": true,
+        "env": ["NODE_ENV"]
+      },
+      "start": {
+        "dependsOn": ["build"],
+        "cache": false,
+        "persistent": true
+      },
+      "deploy": {
+        "dependsOn": ["build"],
+        "outputs": [],
+        "cache": false
+      }
+    },
+    "globalDependencies": [
+      "package.json",
+      "pyproject.toml",
+      "tsconfig.json",
+      "biome.json",
+      ".eslintrc.json",
+      ".prettierrc",
+      ".env*",
+      "pnpm-workspace.yaml"
+    ],
+    "globalEnv": ["NODE_ENV", "CI", "TURBO_HASH"]
+  }

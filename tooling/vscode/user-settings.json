@@ -1,0 +1,110 @@
+{
+  //////////////////// VSCode Settings ////////////////////
+  "security.workspace.trust.untrustedFiles": "open",
+  "files.autoSave": "afterDelay",
+  "files.insertFinalNewline": true,
+  "files.trimFinalNewlines": true,
+  "editor.linkedEditing": true,
+  "workbench.editor.highlightModifiedTabs": true,
+  "terminal.external.osxExec": "warp.app",
+  "terminal.integrated.defaultProfile.osx": "zsh",
+  "terminal.explorerKind": "external",
+  "css.lint.important": "warning",
+  "less.lint.important": "warning",
+  "scss.lint.important": "warning",
+  "workbench.iconTheme": "vscode-icons",
+  "accessibility.signals.lineHasError": {
+    "sound": "off"
+  },
+  "workbench.preferredHighContrastColorTheme": "Visual Studio Dark",
+  "editor.accessibilitySupport": "off",
+  "workbench.tree.indent": 14,
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "editor.formatOnSave": true,
+  "explorer.compactFolders": false,
+  "scm.compactFolders": false,
+
+  //////////////////// Intellisense ////////////////////
+  "tailwindCSS.classFunctions": ["cva", "cx"],
+
+  //////////////////// Language Specific ////////////////////
+  ///// JS/TS /////
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.indentSize": 4
+  },
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.indentSize": 4
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.indentSize": 4
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.indentSize": 2
+  },
+
+  ///// CSS /////
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.indentSize": 2
+  },
+
+  ///// JSON /////
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.indentSize": 2
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.indentSize": 2
+  },
+
+  ///// YAML /////
+  "[yml]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.indentSize": 2
+  },
+  "[yaml]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.indentSize": 2
+  },
+
+  ///// Python /////
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.indentSize": 4
+  },
+
+  ///// Todo Tree Plugin /////
+  "todo-tree.general.statusBar": "tags",
+  "todo-tree.filtering.excludeGlobs": ["**/node_modules", "node_modules/"],
+  "todo-tree.highlights.useColourScheme": true,
+  "todo-tree.highlights.defaultHighlight": {
+    "type": "line"
+  },
+  "todo-tree.highlights.backgroundColourScheme": [
+    "lightcoral",
+    "darkorange",
+    "lightcoral",
+    "darkseagreen",
+    "darkorange",
+    "darkseagreen",
+    "darkseagreen"
+  ],
+  "todo-tree.highlights.foregroundColourScheme": [
+    "white",
+    "white",
+    "white",
+    "white",
+    "white",
+    "white",
+    "black"
+  ],
+  "cursor.cpp.enablePartialAccepts": true,
+  "cursor.composer.queueMessageDefaultBehavior": "stop-and-send",
+  "cursor.composer.usageSummaryDisplay": "always",
+  "docker.extension.enableComposeLanguageServer": false
+}

@@ -1,0 +1,58 @@
+{
+    "compilerOptions": {
+        "extends": "expo/tsconfig.base",
+
+        // Language and Environment
+        "target": "ES2017",
+        "lib": ["dom", "dom.iterable", "esnext"],
+        "jsx": "preserve",
+        "useDefineForClassFields": true,
+
+        // Project
+        "composite": true,
+        "incremental": true,
+
+        // JavaScript Support
+        "allowJs": true,
+        "checkJs": true,
+
+        // Type Checking & Correctness
+        "strict": true,
+        "exactOptionalPropertyTypes": true,
+        "noFallthroughCasesInSwitch": true,
+        "noImplicitOverride": true,
+        "noImplicitReturns": true,
+        "noPropertyAccessFromIndexSignature": true,
+        "noUncheckedIndexedAccess": true,
+        "skipLibCheck": true,
+
+        // Modules
+        "module": "esnext",
+        "moduleResolution": "bundler",
+        "resolveJsonModule": true,
+        "importHelpers": true,
+        // issues with biome
+        // "rewriteRelativeImportExtensions": true,
+        // "noUncheckedSideEffectImports": true,
+        "baseUrl": ".",
+        "paths": {
+            "@/*": ["./*"]
+        },
+
+        // Emit/Output
+        "noEmit": true,
+
+        // Interop
+        "esModuleInterop": true,
+        "isolatedModules": true,
+        "verbatimModuleSyntax": true,
+    },
+    "include": [
+        "**/*.ts",
+        "**/*.tsx",
+        ".expo/types/**/*.ts",
+        "expo-env.d.ts"
+    ],
+    "exclude": ["node_modules"]
+}
+  
